@@ -4,7 +4,7 @@
 
 * $\textcolor[RGB]{90,0,0}{\src\main\java}$\com\reeverse\gseven : directory contenente la classe main necessaria per l'avvio dell'applicazione e di una classe per inizializzare il Servlet utilizzato. 
 
-* $\textcolor[RGB]{0,0,0}{\src\main\java}$\com\reeverse\gseven\controller: directory contenente le classi Controller dell'applicativo. 
+* $\textcolor[RGB]{90,0,0}{\src\main\java}$\com\reeverse\gseven\controller: directory contenente le classi Controller dell'applicativo. 
 
 * $\textcolor[RGB]{90,0,0}{\src\main\java}$\com\reeverse\gseven\model : directory contenente il package dao, comprensivo delle classi che permettono l'accesso alla base dati; il package dto contenente le classi per la gestione della persistenza dei dati dello studente; il package service contente le classi offerenti diverse tipologie di servizio ai Controller. 
 
