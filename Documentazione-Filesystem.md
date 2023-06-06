@@ -2,7 +2,7 @@
 
 * $\textcolor[RGB]{90,0,0}{\src\main\java}$: directory sorgente dove sono contenuti tutti i package e classi relative al progetto. 
 
-* $\textcolor[RGB]{90,0,0}{\src\main\java}$\com\reeverse\gseven : directory contenente la classe main necessaria per l'avvio dell'applicazione e di una classe per inizializzare il Servlet utilizzato. 
+* $\textcolor[RGB]{90,0,0}{\src\main\java}$ $\textcolor[RGB]{0,190,0}{\src\main\java}$\com\reeverse\gseven : directory contenente la classe main necessaria per l'avvio dell'applicazione e di una classe per inizializzare il Servlet utilizzato. 
 
 * $\textcolor[RGB]{90,0,0}{\src\main\java}$\com\reeverse\gseven\controller: directory contenente le classi Controller dell'applicativo. 
 
