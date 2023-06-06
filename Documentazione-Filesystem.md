@@ -1,6 +1,6 @@
 ## Organizzazione del Filesystem
 
-*<span style="color:GREEN"> \src\main\java </span>: directory sorgente dove sono contenuti tutti i package e classi relative al progetto. 
+* $\textcolor[RGB]{180,0,0}{\src\main\java}$: directory sorgente dove sono contenuti tutti i package e classi relative al progetto. 
 
 * \src\main\java\com\reeverse\gseven : directory contenente la classe main necessaria per l'avvio dell'applicazione e di una classe per inizializzare il Servlet utilizzato. 
 
