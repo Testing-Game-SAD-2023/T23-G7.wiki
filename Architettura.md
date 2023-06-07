@@ -40,4 +40,4 @@ Il package controller contiene tutte le classi che intercettano le richieste di 
 
 * RegistrationController: intercetta le richieste di tipo GET e POST sulla pagina di registrazione dell'utente. In particolare, la GET restituisce il form adibito; la POST richiama i servizi di controllo di esistenza dello studente nella base dati, e, se esso non è presente, procede a richiamare il servizio di salvataggio su quest'ultima.
 
-* ResetPasswordProcessController: controller che viene attivato da una GET sulla pagina resetPasswordProcess. Acquisce il token presente nell'URL e fornisce il form per poter cambiare la password dello studente. Il token serve a identificare univocamente lo studente che ha effettuato la richiesta del cambio password.
+* ResetPasswordProcessController: controller che viene attivato da una GET sulla pagina resetPasswordProcess. Acquisce il token presente nell'URL e fornisce il form per poter cambiare la password dello studente. Il token serve a identificare univocamente lo studente che ha effettuato la richiesta del cambio password, inviata tramite POST.
