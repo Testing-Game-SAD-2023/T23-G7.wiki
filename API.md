@@ -37,4 +37,5 @@ I servizi espongono i seguenti metodi:
 ## Registrazione
 
 ### Salvataggio dello studente nella base dati 
-Student saveStudent(String studentForm)
+model.dto.Student saveStudent(model.dto.Student student)
+Permette di salvare lo studente nella base dati e di inviare 
