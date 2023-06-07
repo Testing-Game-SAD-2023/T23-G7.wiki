@@ -31,9 +31,10 @@ In questo caso, il package view è la directory resources/templates, che contien
 * registration.html: contiene il form per permettere allo studente di registrarsi all'applicazione web.
 * login.html: contiene il form per permettere allo studente _registrato_ di accedere al gioco.
 * dashboard.html: pagina del profilo al quale si giunge una volta effettuato l'accesso tramite la pagina login.html.
-* resetPassword.html: contiene il form per inserire l'email e ricevere il link per cambiare la password.
-* resetPasswordProcess.html: pagina di 
-* wrongUser.html
+* resetPassword.html: contiene il form per inserire l'email e ricevere il link con un token per cambiare la password.
+* resetPasswordProcess.html: pagina che viene concatenata al token ricevuto tramite email. Contiene il form per cambiare la password.
+* wrongUser.html: pagina di errore che viene restituita allo studente se l'email inserita in resetPassword non è presente nella base dati.
+
 ## Controller
 
 
