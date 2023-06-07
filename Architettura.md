@@ -6,3 +6,11 @@ L'architettura del progetto è stata realizzata seguendo il pattern architettura
 * Controller,
 
 ognuno con una specifica responsabilità.
+
+I Models, che sono responsabili della gestione dei dati, mettono a disposizione i metodi per l'intefacciamento su Database attraverso i design pattern Data Access Object (DAO), per il recupero dei dati, e Data Transfer Object (DTO), per il loro trasferimento da e verso il Database.
+
+Le Views si occupano delle interazioni con gli utenti, nel nostro caso gli studenti, e permettono la visualizzazione dei dati e ricevono i comandi dagli studenti da inoltrare ai controllers. In Spring Web MVC le Views non sono delle vere e proprie classi Java, bensì sono le pagine HTML. 
+
+I Controllers invece si occupano della recezione delle richieste HTTP inoltrate dalle views e richiamano i servizi implementati nei models. Nella fattispecie, sono stati implementati diversi controllers in base allo specifico servizio richiesto dallo studente.
+
+
