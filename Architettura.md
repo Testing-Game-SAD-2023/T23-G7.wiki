@@ -38,5 +38,6 @@ In questo caso, il package view è la directory resources/templates, che contien
 ## Controller
 Il package controller contiene tutte le classi che intercettano le richieste di tipo GET e POST, richiamando i servizi per soddisfare le varie richieste e restituire la view interessata. I controller sono i seguenti:
 
-*RegistrationController: intercetta le richieste di tipo GET e POST sulla pagina di registrazione dell'utente. In particolare, la GET restituisce il form adibito; la POST richiama i servizi di controllo di esistenza dello studente nella base dati, e, se esso non è presente, procede a richiamare il servizio di salvataggio su quest'ultima.
+* RegistrationController: intercetta le richieste di tipo GET e POST sulla pagina di registrazione dell'utente. In particolare, la GET restituisce il form adibito; la POST richiama i servizi di controllo di esistenza dello studente nella base dati, e, se esso non è presente, procede a richiamare il servizio di salvataggio su quest'ultima.
 
+* ResetPasswordProcessController: controller che viene attivato da una GET sulla pagina resetPasswordProcess. Acquisce il token presente nell'URL e fornisce il form per poter cambiare la password dello studente. Il token serve a identificare univocamente lo studente che ha effettuato la richiesta del cambio password.
