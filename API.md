@@ -8,25 +8,30 @@ I servizi implementati sono i seguenti:
 ### Student
 La struttura dati utilizzata per memorizzare le informazioni personali dello studente è la seguente:
 
+	private String name;
+	private String surname;
+	private String gender;
+	private String nationality;
+	private String studyTitle;
+	private String dateOfBirth;
 
-    private String name
-    private String username
-    private String gender
-    private String 
 
 ### SignupInfo
-La struttura dati utilizzata per memorizzare le informazioni per la gestione del profilo dello studento sull'applicazione è la seguente:
+La struttura dati utilizzata per memorizzare le informazioni per la gestione del profilo dello studente sull'applicazione è la seguente:
 
-    private String email
-    private String password
-    private Role role
+    private String email;
+    private String password;
+    private List<Role> roles = new ArrayList<>();
 
 ### RoleInfo
 La struttura dati utilizzata per memorizzare le informazioni per la gestione del ruolo dello studente sull'applicazione è la seguente:
 
     private long int id
-    private String 
+    private String name;
+
 I servizi espongono i seguenti metodi:
-## Registrazione
+
+### Registrazione
+
 ### Salvataggio dello studente nella base dati 
 saveStudent(String studentForm)
