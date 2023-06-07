@@ -20,6 +20,7 @@ Il package model è suddiviso in due ulteriori package, il package DTO e il DAO.
 Il package DTO contiene le classi adibite al trasferimento dei dati ai moduli dell'applicazione.
 * Role: classe che consente di creare, gestire e usare i ruoli.
 * Student: classe che consente di creare, gestire e usare 
+
 Il package DAO contiene le classi adibite alla persistenza dei dati, ovvero l'accesso al database e il trasferimento delle informazioni alle classi DTO in particolare dello studente. Spring Data MongoDB mette a disposizione delle classi che implementano automaticamente le operazioni sulla base dati. Per fare ciò bisogna creare delle _interface_ che ereditano le classi native di MongoDB. Le _interface_ sono le seguenti: 
 * IRoleDAO: classe che gestisce l'accesso alle informazioni dei ruoli contenute nella base dati.
 * IStudentDAO: classe che gestisce l'accesso alle informazioni degli studenti contenute nella base dati.
