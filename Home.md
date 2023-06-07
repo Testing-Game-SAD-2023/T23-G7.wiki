@@ -13,5 +13,5 @@ di gioco più complessi. All’atto della registrazione, lo studente fornirà no
 desiderabile raccogliere anche altre informazioni sugli studenti, come il corso di studi a cui sono iscritti (Bachelor, Master Degree, o altro).
 All’atto della autenticazione, lo studente fornirà l’indirizzo email fornito per la registrazione e la relativa password, il sistema dopo aver
 controllato la validità dei dati forniti, autenticherà il giocatore e gli fornirà una schermata per l’accesso alle funzionalità di gioco o di
-consultazione delle sessioni di gioco passate
+consultazione delle sessioni di gioco passate.
 
