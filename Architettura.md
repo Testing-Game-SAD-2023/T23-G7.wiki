@@ -13,4 +13,7 @@ Le Views si occupano delle interazioni con gli studenti, permettono la visualizz
 
 I Controllers invece si occupano della recezione delle richieste HTTP inoltrate dalle views e richiamano i servizi implementati nei models. Nella fattispecie, sono stati implementati diversi controllers per far fronte ai diversi servizi richiesti dalle specifiche di progetto.
 
+# Model
+
+
 
