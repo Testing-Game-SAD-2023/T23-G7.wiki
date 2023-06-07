@@ -36,6 +36,6 @@ In questo caso, il package view è la directory resources/templates, che contien
 * wrongUser.html: pagina di errore che viene restituita allo studente se l'email inserita in resetPassword non è presente nella base dati.
 
 ## Controller
-
+Il package controller contiene tutte le classi che intercettano le richieste di tipo GET e POST, richiamando i servizi per soddisfare le varie richieste e restituire la view interessata. I controller sono i seguenti:
 
 
