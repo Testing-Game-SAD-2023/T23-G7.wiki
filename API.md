@@ -16,9 +16,17 @@ La struttura dati utilizzata per memorizzare le informazioni personali dello stu
 
 ### SignupInfo
 La struttura dati utilizzata per memorizzare le informazioni per la gestione del profilo dello studento sull'applicazione è la seguente:
+
     private String email
     private String password
+    private Role role
 
+### RoleInfo
+La struttura dati utilizzata per memorizzare le informazioni per la gestione del ruolo dello studente sull'applicazione è la seguente:
+
+    private long int id
+    private String 
 I servizi espongono i seguenti metodi:
 ## Registrazione
-### saveStudent(String studentForm)
+### Salvataggio dello studente nella base dati 
+saveStudent(String studentForm)
