@@ -24,7 +24,7 @@ La struttura dati utilizzata per memorizzare le informazioni personali e del pro
     private boolean enabled; //flag che indica se il profilo è stato abilitato (verificato).
     private List<Role> roles = new ArrayList<>(); //lista di ruoli associati allo studente (in questo caso "STUDENTE")
 
-### RoleInfo
+### Role
 La struttura dati utilizzata per memorizzare le informazioni per la gestione del ruolo dello studente sull'applicazione è la seguente:
 
     private long int id
