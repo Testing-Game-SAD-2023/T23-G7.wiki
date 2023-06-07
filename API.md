@@ -23,6 +23,7 @@ La struttura dati utilizzata per memorizzare le informazioni per la gestione del
     private String password;
     private String confirmToken;
     private String passwordToken;
+    private boolean enabled;
     private List<Role> roles = new ArrayList<>();
 
 ### RoleInfo
@@ -33,7 +34,7 @@ La struttura dati utilizzata per memorizzare le informazioni per la gestione del
 
 I servizi espongono i seguenti metodi:
 
-### Registrazione
+## Registrazione
 
 ### Salvataggio dello studente nella base dati 
-saveStudent(String studentForm)
+Student saveStudent(String studentForm)
