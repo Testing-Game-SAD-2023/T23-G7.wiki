@@ -37,8 +37,11 @@ I servizi espongono i seguenti metodi:
 ### Salvataggio dello studente nella base dati 
     model.dto.Student saveStudent(model.dto.Student student)
 Permette di salvare lo studente nella base dati e di inviare alla sua email, che deve essere fornita in fase di registrazione, un link da cliccare per confermare la sua identità.
+
 **Input**: lo studente con tutti i campi
+
 **Return type**:
+
 **Exception type**: ConnectionErrorException: connessione fallita alla base dati. StudentAlreadyExistsException: lo studente ha fornito una email associata a un profilo già _registrato_ e _verificato_.
 
 ## Login
