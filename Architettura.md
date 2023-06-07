@@ -11,6 +11,6 @@ I Models, che sono responsabili della gestione dei dati, mettono a disposizione 
 
 Le Views si occupano delle interazioni con gli utenti, nel nostro caso gli studenti, e permettono la visualizzazione dei dati e ricevono i comandi dagli studenti da inoltrare ai controllers. In Spring Web MVC le Views non sono delle vere e proprie classi Java, bensì sono le pagine HTML. 
 
-I Controllers invece si occupano della recezione delle richieste HTTP inoltrate dalle views e richiamano i servizi implementati nei models. Nella fattispecie, sono stati implementati diversi controllers in base allo specifico servizio richiesto dallo studente.
+I Controllers invece si occupano della recezione delle richieste HTTP inoltrate dalle views e richiamano i servizi implementati nei models. Nella fattispecie, sono stati implementati diversi controllers per far fronte ai diversi servizi richiesti dalle specifiche di progetto.
 
 
