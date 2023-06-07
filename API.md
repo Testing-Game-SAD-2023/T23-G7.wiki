@@ -5,7 +5,7 @@ I servizi implementati sono i seguenti:
 * Cambio Password
 
 ## Strutture dati
-### Studente
+### Student
 La struttura dati utilizzata per memorizzare le informazioni personali dello studente è la seguente:
 
 
