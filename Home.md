@@ -1,32 +1,17 @@
-Il repository ha il fine di riportare l’implementazione e le modifiche apportate al progetto in fase di sviluppo. Il lavoro svolto dal Team consiste nello sviluppo di parte di un applicativo web finalizzato alla realizzazione di un gioco di Testing, dove gli studenti, sviluppando dei test da applicare a delle classi Java, competono contro dei bot o altri giocatori, guadagnando punti vincendo. In particolare, si tratta della registrazione e l’autenticazione degli studenti all'applicativo. Lo sviluppo del lavoro si svolge sulla definizione e l’implementazione dei seguenti casi d’uso: 
+# Tasks 2 & 3 : Requisiti sulla Registrazione ed Autenticazione dei Giocatori
 
-* Registration  
+## Gruppo 7 
+* Luca Comentale M63001520
+* Carmine De Monaco M63001414
+* Emanuele Di Maio M63001427
+* Roberta Di Marino M63001523
+* Giovanni Dioguardi M63001418
 
-* Login  
+## Requisiti del task
+L’applicazione deve consentire agli studenti di registrarsi per poter conservare la storia delle attività svolte, oppure per accedere a requisiti
+di gioco più complessi. All’atto della registrazione, lo studente fornirà nome, cognome, un indirizzo email valido ed una password, il sistema dopo aver controllato la validità dei dati forniti, aggiungerà il giocatore all’elenco dei giocatori registrati e gli assocerà un Id univoco. Sarebbe
+desiderabile raccogliere anche altre informazioni sugli studenti, come il corso di studi a cui sono iscritti (Bachelor, Master Degree, o altro).
+All’atto della autenticazione, lo studente fornirà l’indirizzo email fornito per la registrazione e la relativa password, il sistema dopo aver
+controllato la validità dei dati forniti, autenticherà il giocatore e gli fornirà una schermata per l’accesso alle funzionalità di gioco o di
+consultazione delle sessioni di gioco passate
 
-* Change Password 
-
-Il team ha scelto di incentrare la progettazione e lo sviluppo del software mediante pattern architetturale MVC.  
-Di seguito si riportano le tecnologie utilizzate in fase di sviluppo:  
-
-* **Linguaggio Implementativo**: Java 17; 
-
-* **Database**: Database Documentale MongoDB; 
-
-* **Build Automation**: Maven; 
-
-* **Servlet**: Tomcat Apache;  
-
-* **Supporto allo sviluppo**: Spring Boot DevTools 3.1.0; 
-
-* **Pattern Architetturali**: Spring Web MVC; 
-
-* **Autenticazione**: Spring Security 6.1.0; 
-
-* **Accesso al Database**: Spring Data MongoDB; 
-
-* **Template Engine**: Thymeleaf; 
-
-* **Template**: html; 
-
-* **Servizio Email**: Spring Java Mail Sender; 
