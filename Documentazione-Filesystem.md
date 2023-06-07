@@ -10,5 +10,5 @@
 
 * $\textcolor[RGB]{90,0,0}{\src\main\java}$\com\reeverse\gseven\utility : directory contenente le classi implementative delle configurazioni e delle utilità.
 
-* \src\main\resources : directory sorgente dove sono contenuti i package relativi ai template utilizzati. 
+* $\textcolor[RGB]{90,0,0}{\src\main\java}$\src\main\resources : directory sorgente dove sono contenuti i package relativi ai template utilizzati. 
 
