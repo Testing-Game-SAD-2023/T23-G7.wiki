@@ -16,11 +16,13 @@ La struttura dati utilizzata per memorizzare le informazioni personali dello stu
 	private String dateOfBirth;
 
 
-### SignupInfo
+### RegistrationInfo
 La struttura dati utilizzata per memorizzare le informazioni per la gestione del profilo dello studente sull'applicazione è la seguente:
 
     private String email;
     private String password;
+    private String confirmToken;
+    private String passwordToken;
     private List<Role> roles = new ArrayList<>();
 
 ### RoleInfo
