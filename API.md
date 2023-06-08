@@ -35,20 +35,37 @@ I servizi espongono i seguenti metodi:
 ## Registrazione
 
 ### Salvataggio dello studente nella base dati 
-    model.dto.Student saveStudent(model.dto.Student student)
-Permette di salvare lo studente nella base dati e di inviare alla sua email, che deve essere fornita in fase di registrazione, un link da cliccare per confermare la sua identità.
+    model.dto.Student saveStudent(model.dto.Student studentForm)
+Metodo che permette di salvare lo studente sulla base dati. Come parametro di ingresso deve essere passato un oggetto di tipo _Student _con tutti i campi popolati escluso l'_id_, che verrà creato e associato allo studente automaticamente, operazione che viene svolta dalla base dati. Inoltre viene generato un token di conferma dell'identità, che viene inviato tramite email allo studente appena registrato al fine di verificare la sua identità. L'oggetto _studentForm _ può essere popolato da un apposito form.
 
-**Input**: lo studente con tutti i campi
+**Input**: _studentForm_ oggetto di tipo {@code Student} che deve contenere i campi pieni, al fine di salvare lo studente sulla base dati.
 
-**Return type**:
+**Return type**: Non ritorna valori. Eventuali errori che possono presentarsi, sono eccezioni che devono che devono essere opportunamente gestite con try-catch.
 
-**Exception type**: ConnectionErrorException: connessione fallita alla base dati. StudentAlreadyExistsException: lo studente ha fornito una email associata a un profilo già _registrato_ e _verificato_.
+**Exception type**: _StudentAlreadyRegisteredException_ si sta tentato di salvare nella base dati uno studente con una email già registrata.
 
 ## Login
+
 ### Autenticazione dello studente
 **Non lo fa già Spring?**
 
 ## Cambio Password
 ### Richiesta del cambio password
-    void(????) changePassword(String email, String newPassword)
-Permette cambiare la password dello studente
+    public void sendEmailChangePassword(String email) throws utility.exceptions.StudentNotFoundException
+Metodo che permette di cominciare la procedura di cambio password. In particolare, viene generato un token di una pagina univoca, chiamato token password. Il token viene salvato sulla base dati e inviata tramite email allo studente.
+
+**Input**: _email_ parametro di tipo _String_ che permette di cercare sulla base dati lo studente e inviare il token da cliccare.
+
+**Return type**: Non ritorna valori. Eventuali errori che possono presentarsi, sono eccezioni che devono che devono essere opportunamente gestite con try-catch.
+
+**Exception type**: _StudentNotFoundException_ eccezione restituita quando l'email fornita in ingresso non corrisponde a nessuno studente nella base dati.
+
+    public void changePassword(String passwordToken, String newPassword) throws PasswordTokenNotFoundException
+Metodo che permette di effettuare il salvataggio della nuova password sulla base dati. In particolare, viene fornito il  token della password, preso dall'URL della pagina univoca e la nuova password in chiaro (NON cifrata). Alla fine del cambio, il token viene cancellato.
+
+**Input**: _passwordToken_ parametro di tipo _String_ che funge da chiave di ricerca per selezionare lo studente che ha richiesto il cambio.
+_newPassword_ parametro di tipo _String_, ed è la nuova password scritta in chiaro (NON cifrata) da salvare nella base dati allo studente che ha richiesto il cambio.
+**Return type**: Non ritorna valori. Eventuali errori che possono presentarsi, sono eccezioni che devono che devono essere opportunamente gestite con try-catch.
+
+**Exception type**: _PasswordTokenNotFoundException_ eccezione restituita quando il token della password fornito in input non esiste nella base dati.
+
