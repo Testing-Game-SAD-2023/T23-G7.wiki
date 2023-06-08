@@ -44,7 +44,7 @@ Il package controller contiene tutte le classi che intercettano le richieste di 
 
 * LoginController: restituisce il form di autenticazione dello studente. Il metodo POST, implementato direttamente in Spring Security, verifica l'autenticità dello studente che sta effettuando il login.
 
-* ResetPasswordController: questo controller  restituisce il form per l'immissione della mail alla quale inviare il token per il cambio password. Dopodichè il controller effettua una ricerca sul database dello studente con quella mail e, in base al risultato della ricerca, restituisce la schermata di login, in caso di successo, oppure di errore altrimenti.
+* ResetPasswordController: questo controller  restituisce il form per l'immissione della mail alla quale inviare il token per il cambio password. Dopodichè il controller effettua una ricerca sul database dello studente con quella mail e, in base al risultato della ricerca, restituisce la schermata di login, in caso di successo, o di errore in caso contrario.
 
 * RegistrationController: intercetta le richieste di tipo GET e POST sulla pagina di registrazione dell'utente. In particolare, la GET restituisce il form adibito; la POST richiama i servizi di controllo di esistenza dello studente nella base dati, e, se esso non è presente, procede a richiamare il servizio di salvataggio su quest'ultima.
 
