@@ -21,3 +21,5 @@ Di seguito si riportano le tecnologie utilizzate in fase di sviluppo:
 * **Template**: html; 
 
 * **Servizio Email**: Spring Java Mail Sender;
+
+* **Diagrammi UML**: Visual Paradigm Community Edition 17.1;
