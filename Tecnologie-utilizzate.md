@@ -18,7 +18,7 @@ Di seguito si riportano le tecnologie utilizzate in fase di sviluppo:
 
 * **Template Engine**: Thymeleaf; 
 
-* **Template**: html; 
+* **Template**: HTML 5.2, CSS, JavaScript;
 
 * **Servizio Email**: Spring Java Mail Sender;
 
