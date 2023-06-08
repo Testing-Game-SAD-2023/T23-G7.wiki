@@ -52,7 +52,7 @@ Metodo che permette di salvare lo studente sulla base dati. Come parametro di in
 ## Cambio Password
 ### Richiesta del cambio password
     public void sendEmailChangePassword(String email) throws utility.exceptions.StudentNotFoundException
-Metodo che permette di cominciare la procedura di cambio password. In particolare, viene generato un token di una pagina univoca, chiamato token password. Il token viene salvato sulla base dati e inviata tramite email allo studente.
+Metodo che permette di cominciare la procedura di cambio password. In particolare, viene generato un token di una pagina univoca, chiamato token password, il quale viene salvato sulla base dati e inviato tramite email allo studente.
 
 **Input**: _email_ parametro di tipo _String_ che permette di cercare sulla base dati lo studente e inviare il token da cliccare.
 
