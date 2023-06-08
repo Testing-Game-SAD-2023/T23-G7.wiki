@@ -35,7 +35,7 @@ I servizi espongono i seguenti metodi:
 ## Registrazione
 
 ### Salvataggio dello studente nella base dati 
-    model.dto.Student saveStudent(model.dto.Student studentForm)
+    model.dto.Student registerStudent(model.dto.Student studentForm)
 Metodo che permette di salvare lo studente sulla base dati. Come parametro di ingresso deve essere passato un oggetto di tipo _Student _con tutti i campi popolati escluso l'_id_, che verrà creato e associato allo studente automaticamente, operazione che viene svolta dalla base dati. Inoltre viene generato un token di conferma dell'identità, che viene inviato tramite email allo studente appena registrato al fine di verificare la sua identità. L'oggetto _studentForm _ può essere popolato da un apposito form.
 
 **Input**: _studentForm_ oggetto di tipo {@code Student} che deve contenere i campi pieni, al fine di salvare lo studente sulla base dati.
@@ -61,8 +61,8 @@ Metodo che permette di cominciare la procedura di cambio password. In particolar
 **Return type**: Non ritorna valori. Le eccezioni che possono presentarsi devono essere opportunamente gestite con try-catch.
 
 **Exception type**: _StudentNotFoundException_ eccezione restituita quando l'email fornita in ingresso non corrisponde a nessuno studente nella base dati.
-
-    public void changePassword(String passwordToken, String newPassword) throws PasswordTokenNotFoundException
+***
+    public void changePassword(String passwordToken, String newPassword) throws utility.exceptions.PasswordTokenNotFoundException
 Metodo che permette di effettuare il salvataggio della nuova password sulla base dati. In particolare, riceve in input il  token della password, preso dall'URL della pagina univoca e la nuova password in chiaro (NON cifrata). Alla fine della procedura, il token viene cancellato dal database.
 
 **Input**:
