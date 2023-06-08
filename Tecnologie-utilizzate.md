@@ -23,3 +23,5 @@ Di seguito si riportano le tecnologie utilizzate in fase di sviluppo:
 * **Servizio Email**: Spring Java Mail Sender;
 
 * **Diagrammi UML**: Visual Paradigm Community Edition 17.1;
+
+* **Account Mail**: Google Account;
