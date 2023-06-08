@@ -63,7 +63,9 @@ Metodo che permette di cominciare la procedura di cambio password. In particolar
     public void changePassword(String passwordToken, String newPassword) throws PasswordTokenNotFoundException
 Metodo che permette di effettuare il salvataggio della nuova password sulla base dati. In particolare, viene fornito il  token della password, preso dall'URL della pagina univoca e la nuova password in chiaro (NON cifrata). Alla fine del cambio, il token viene cancellato.
 
-**Input**: _passwordToken_ parametro di tipo _String_ che funge da chiave di ricerca per selezionare lo studente che ha richiesto il cambio.
+**Input**:
+
+_passwordToken_ parametro di tipo _String_ che funge da chiave di ricerca per selezionare lo studente che ha richiesto il cambio.
 
 _newPassword_ parametro di tipo _String_, ed è la nuova password scritta in chiaro (NON cifrata) da salvare nella base dati allo studente che ha richiesto il cambio.
 
