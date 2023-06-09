@@ -14,4 +14,6 @@ desiderabile raccogliere anche altre informazioni sugli studenti, come il corso 
 All’atto della autenticazione, lo studente fornirà l’indirizzo email fornito per la registrazione e la relativa password; il sistema dopo aver
 controllato la validità dei dati forniti, autenticherà il giocatore e gli fornirà una schermata per l’accesso alle funzionalità di gioco o di consultazione delle sessioni di gioco passate.
 
-## [Specifiche di Progetto](https://github.com/Testing-Game-SAD-2023/T23-G7/wiki)
+## [Specifiche di Progetto](https://github.com/Testing-Game-SAD-2023/T23-G7/wiki/Specifiche-di-Progetto)
+## [Architettura](https://github.com/Testing-Game-SAD-2023/T23-G7/wiki/Architettura)
+## [Specifiche di Progetto](https://github.com/Testing-Game-SAD-2023/T23-G7/wiki/Tecnologie-utilizzate)
