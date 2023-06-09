@@ -16,4 +16,4 @@ controllato la validità dei dati forniti, autenticherà il giocatore e gli forn
 
 ## [Specifiche di Progetto](https://github.com/Testing-Game-SAD-2023/T23-G7/wiki/Specifiche-di-Progetto)
 ## [Architettura](https://github.com/Testing-Game-SAD-2023/T23-G7/wiki/Architettura)
-## [Specifiche di Progetto](https://github.com/Testing-Game-SAD-2023/T23-G7/wiki/Tecnologie-utilizzate)
+## [Tecnologie Utilizzate](https://github.com/Testing-Game-SAD-2023/T23-G7/wiki/Tecnologie-utilizzate)
