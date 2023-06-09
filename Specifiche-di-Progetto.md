@@ -33,7 +33,7 @@ quest’ultima verrà aggiornata nel sistema.
 ## Storie utente
 Storie utente
 * Come studente non registrato, voglio accedere alla pagina di registrazione
-dell’applicazione,in modo da potermi registrare.
+dell’applicazione, in modo da potermi registrare.
 * Come studente registrato, voglio accedere alla pagina di autenticazione
 dell’applicazione, in modo da potermi autenticare.
 * Come studente registrato, voglio accedere alla pagina di cambio password
@@ -41,7 +41,7 @@ dell’applicazione, in modo da poter cambiare la password.
 
 ## Requisiti Non Funzionali
 ### Sicurezza
-Per soddisfare i requisiti di sicurazza si richiede all’applicazione che :
+Per soddisfare i requisiti di sicurezza si richiede all’applicazione che :
 * Uno studente non autenticato non deve poter accedere alla schermata
 per l’accesso alle funzionalità di gioco, di consultazione delle sessioni di
 gioco passate e di logout.
@@ -49,7 +49,7 @@ gioco passate e di logout.
 login
 * Uno studente che intende registrarsi non deve poter registrarsi senza
 aver effettuato la conferma della propria email.
-* Uno studente registrato che intede cambiare la propria password non
+* Uno studente registrato che intende cambiare la propria password non
 può terminare l’operazione senza aver effettuato la conferma tramite la
 propria email.
 * Il sistema deve garantire che la password non sia visibile in chiaro
@@ -66,3 +66,52 @@ del sistema in caso di errori o interruzioni.
 * Manutenibilità: facilità di manutenzione del sistema, modularità del
 codice, la documentazione e la facilità di individuazione e correzione
 degli errori.
+
+## Glossario
+## Stima Dei Costi
+## Visione ad alto livello del sistema
+In figura (2.1) si presenta una vista semplice e chiara dall’esterno del
+sistema software, mostrando le User Interface con le quali le entità esterne
+interagiscono e i servizi esterni che vengono utilizzati.
+
+###Context Diagram
+![ContextDiagram](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/e8299f6e-4fbe-4be9-96dc-246321c4aa06)
+
+Nel sistema è previsto che tramite il browser si possa accedere alle seguenti
+interfacce utente:
+* RegistrationUI: dedicata all’inserimento dei dati personali dello studente che intende registrarsi.
+* LoginUI: dedicata all’autenticazione dello studente. Risulta essere
+l’interfaccia utente principale poichè da quest’ultima uno studente non
+registrato, mediante la funzionalità "Create New Account" verrà indirizzato all’interfaccia RegistrationUI e potrà registrarsi; sarà possibile
+cambiare la password per uno studente registrato mediante la funzionalità "Forgot Password?" attraverso la quale verrà indirizzato alla pagina ChangePasswordUI; per uno studente autenticato sarà possibile
+accedere alla dashboard dedicata alle funzionalità di gioco.
+* ChangePasswordUI: dedicata all’inserimento dell’email per avviare
+l’operazione di cambio password.
+* ChangePasswordUI: dedicata all’operazione effettiva di cambio password.
+* DashboardUI: dedicata all’accesso alle funzionalità di gioco, sessione
+delle partite passate e al logout.
+Nel sistema è previsto che tramite l’external system MailServiceGoogle
+è possibile usufruire del servizio email per l’invio della conferma email che
+dovrà effettuare lo studente.
+
+### LoginUI 
+![Login](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/6fbf0a3f-f34f-4b32-bd81-a114f03cac8b)
+
+
+### RegistrationUI
+![Register](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/d85b474f-b918-43d3-b4dc-20bd2ed9327e)
+
+
+### ChangePasswordUI 
+![ChangePassword](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/85a66db9-7bc2-40fb-aa68-357b59bc2784)
+
+
+### ChangePasswordProcessUI
+![ResetPassword](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/7a99ce03-3ed6-44d9-a601-9f1b1d37638e)
+
+### DashboardUI
+
+
+
+
+
