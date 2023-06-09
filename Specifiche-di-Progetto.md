@@ -74,7 +74,7 @@ In figura (2.1) si presenta una vista semplice e chiara dall’esterno del
 sistema software, mostrando le User Interface con le quali le entità esterne
 interagiscono e i servizi esterni che vengono utilizzati.
 
-###Context Diagram
+### Context Diagram
 ![ContextDiagram](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/e8299f6e-4fbe-4be9-96dc-246321c4aa06)
 
 Nel sistema è previsto che tramite il browser si possa accedere alle seguenti
