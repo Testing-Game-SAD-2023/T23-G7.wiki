@@ -31,8 +31,8 @@ In questo caso, il package view è la directory resources/templates, che contien
 * registration.html: contiene il form per permettere allo studente di registrarsi all'applicazione web.
 * login.html: contiene il form per permettere allo studente _registrato_ di accedere al gioco.
 * dashboard.html: pagina del profilo al quale si giunge una volta effettuato l'accesso tramite la pagina login.html.
-* resetPassword.html: contiene il form per inserire l'email e ricevere il link con un token per cambiare la password.
-* resetPasswordProcess.html: pagina che viene concatenata al token ricevuto tramite email. Contiene il form per cambiare la password.
+* changePassword.html: contiene il form per inserire l'email e ricevere il link con un token per cambiare la password.
+* changePasswordProcess.html: pagina che viene concatenata al token ricevuto tramite email. Contiene il form per cambiare la password.
 * wrongUser.html: pagina di errore che viene restituita allo studente se l'email inserita in resetPassword non è presente nella base dati.
 
 ## Controller
@@ -44,8 +44,8 @@ Il package controller contiene tutte le classi che intercettano le richieste di 
 
 * LoginController: restituisce il form di autenticazione dello studente. Il metodo POST, implementato direttamente in Spring Security, verifica l'autenticità dello studente che sta effettuando il login.
 
-* ResetPasswordController: questo controller  restituisce il form per l'immissione della mail alla quale inviare il token per il cambio password. Dopodiché il controller effettua una ricerca sul database dello studente con quella mail e, in base al risultato della ricerca, restituisce la schermata di login, in caso di successo, o di errore in caso contrario.
+* ChangePasswordController: questo controller  restituisce il form per l'immissione della mail alla quale inviare il token per il cambio password. Dopodiché il controller effettua una ricerca sul database dello studente con quella mail e, in base al risultato della ricerca, restituisce la schermata di login, in caso di successo, o di errore in caso contrario.
 
 * RegistrationController: intercetta le richieste di tipo GET e POST sulla pagina di registrazione dello studente. In particolare, la GET restituisce il form adibito alla registrazione ; la POST richiama i servizi di controllo di esistenza dello studente nella base dati, e, se esso non è presente, procede a richiamare il servizio di salvataggio su quest'ultima.
 
-* ResetPasswordProcessController: controller che viene attivato da una GET sulla pagina resetPasswordProcess. Acquisice il token presente nell'URL e fornisce il form per poter cambiare la password dello studente. Il token serve a identificare univocamente lo studente che ha effettuato la richiesta del cambio password, inviata tramite POST.
+* ChangePasswordProcessController: controller che viene attivato da una GET sulla pagina resetPasswordProcess. Acquisice il token presente nell'URL e fornisce il form per poter cambiare la password dello studente. Il token serve a identificare univocamente lo studente che ha effettuato la richiesta del cambio password, inviata tramite POST.
