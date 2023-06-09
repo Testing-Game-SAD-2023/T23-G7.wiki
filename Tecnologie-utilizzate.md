@@ -25,3 +25,5 @@ Di seguito si riportano le tecnologie utilizzate in fase di sviluppo:
 * **Diagrammi UML**: Visual Paradigm Community Edition 17.1;
 
 * **Account Mail**: Google Account;
+
+* **Testing**: Spring Boot Test;
