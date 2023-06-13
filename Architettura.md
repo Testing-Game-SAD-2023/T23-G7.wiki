@@ -44,8 +44,8 @@ Il package controller contiene tutte le classi che intercettano le richieste di 
 
 * **LoginController**: restituisce il form di autenticazione dello studente. Il metodo POST, implementato direttamente in Spring Security, verifica l'autenticità dello studente che sta effettuando il login.
 
+* **RegistrationController**: intercetta le richieste di tipo GET e POST sulla pagina di registrazione dello studente. In particolare, la GET restituisce il form adibito alla registrazione; la POST richiama i servizi di controllo di esistenza dello studente nella base dati, e, se esso non è presente, procede a richiamare il servizio di salvataggio su quest'ultima.
+
 * **ChangePasswordController**: questo controller  restituisce il form per l'immissione della mail alla quale inviare il token per il cambio password. Dopodiché il controller effettua una ricerca sul database dello studente con quella mail e, in base al risultato della ricerca, restituisce la schermata di login, in caso di successo, o di errore in caso contrario.
 
-* **RegistrationController**: intercetta le richieste di tipo GET e POST sulla pagina di registrazione dello studente. In particolare, la GET restituisce il form adibito alla registrazione ; la POST richiama i servizi di controllo di esistenza dello studente nella base dati, e, se esso non è presente, procede a richiamare il servizio di salvataggio su quest'ultima.
-
-* **ChangePasswordProcessController**: controller che viene attivato da una GET sulla pagina _resetPasswordProcess_. Acquisice il token presente nell'URL e fornisce il form per poter cambiare la password dello studente. Il token serve a identificare univocamente lo studente che ha effettuato la richiesta del cambio password, inviata tramite POST.
+* **ChangePasswordProcessController**: controller che viene attivato da una GET sulla pagina _changePasswordProcess_. Acquisice il token presente nell'URL e fornisce il form per poter cambiare la password dello studente. Il token serve a identificare univocamente lo studente che ha effettuato la richiesta del cambio password, inviata tramite POST.
