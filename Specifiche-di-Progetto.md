@@ -12,6 +12,7 @@ l’accesso alle funzionalità di gioco o di consultazione delle sessioni di
 gioco passate.
 ## Requisiti Funzionali
 I requisiti funzionali previsti per la web app sono i seguenti:
+
 • L’applicazione deve consentire agli studenti di potersi registrare inserendo i propri dati personali e le credenziali di accesso. In particolare,
 per i dati personali sono richiesti nome, cognome, data di nascita, sesso, nazionalità e istruzione; per le credenziali di accesso, sono richieste
 un’email ed una password. Per confermare la registrazione, allo studente è richiesto di confermare la validità della propria email tramite
