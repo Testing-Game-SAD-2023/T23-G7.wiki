@@ -33,7 +33,7 @@ In questo caso, il package view è la directory resources/templates, che contien
 * _dashboard.html_: pagina del profilo al quale si giunge una volta effettuato l'accesso tramite la pagina login.html.
 * _changePassword.html_: contiene il form per inserire l'email e ricevere il link con un token per cambiare la password.
 * _changePasswordProcess.html_: pagina che viene concatenata al token ricevuto tramite email. Contiene il form per cambiare la password.
-* _wrongUser.html_: pagina di errore che viene restituita allo studente se l'email inserita in resetPassword non è presente nella base dati.
+* _wrongUser.html_: pagina di errore che viene restituita allo studente se l'email inserita in changePassword non è presente nella base dati.
 
 ## Controller
 Il package controller contiene tutte le classi che intercettano le richieste di tipo GET e POST, richiamando i servizi per soddisfare le varie richieste e restituire la view interessata. I controller sono i seguenti:
