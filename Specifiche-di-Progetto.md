@@ -18,12 +18,14 @@ un’email ed una password. Per confermare la registrazione, allo studente è ri
 un url inviato dal sistema all’email fornita all’atto della registrazione.
 In seguito alla conferma dell’email, lo studente risulterà registrato ed
 eventualmente potrà autenticarsi.
-3
+
 • L’applicazione deve consentire ad uno studente di autenticarsi inserendo le proprie credenziali di accesso, ossia email e password.
+
 • L’applicazione deve consentire ad uno studente autenticato di poter
 accedere ad una schermata per l’accesso alle funzionalità di gioco o di
 consultazione delle sessioni di gioco passate. Inoltre, lo studente deve
 avere la possibilità di effettuare il logout.
+
 • L’applicazione deve consentire ad uno studente di poter effettuare un
 cambio della propria password. Lo studente è tenuto a inserire l’e-
 mail associata all’account di cui vuole cambiare la password. All’atto
