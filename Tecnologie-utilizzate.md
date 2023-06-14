@@ -1,5 +1,7 @@
 Di seguito si riportano le tecnologie utilizzate in fase di sviluppo:  
 
+* **IDE**: SpringToolSuite4;
+
 * **Linguaggio Implementativo**: Java 17; 
 
 * **Database**: Database Documentale MongoDB; 
@@ -27,3 +29,5 @@ Di seguito si riportano le tecnologie utilizzate in fase di sviluppo:
 * **Account Mail**: Google Account;
 
 * **Testing**: Spring Boot Test;
+
+* **Container** : Docker;
