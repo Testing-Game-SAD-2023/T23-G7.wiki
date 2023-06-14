@@ -1,4 +1,6 @@
 #  Application Programming Interface
+Le API dei servizi implementati sono state pensate per essere utilizzate dai nello stesso ambiente di sviluppo da noi utilizzato. Per sapere i requisiti tecnici e le tecnologie implementate si faccia riferimento a 
+
 I servizi implementati sono i seguenti:
 * Registrazione
 * Login
