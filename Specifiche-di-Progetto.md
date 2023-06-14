@@ -70,6 +70,12 @@ codice, la documentazione e la facilità di individuazione e correzione
 degli errori.
 
 ## Stima Dei Costi
+Si riporta una stima dei costi del processo di sviluppo del software:
+
+![MicrosoftTeams-image (2)](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/10eeae0e-a590-4316-bb50-edd35db69219)
+![MicrosoftTeams-image](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/f2cc2151-75a3-478e-9b27-d72f2f069be5)
+![MicrosoftTeams-image (1)](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/12f0a26f-879f-422b-8350-605103957975)
+
 
 
 ## Visione ad alto livello del sistema
