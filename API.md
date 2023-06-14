@@ -1,5 +1,5 @@
 #  Application Programming Interface
-Le API dei servizi implementati sono state pensate per essere utilizzate dai nello stesso ambiente di sviluppo da noi utilizzato. Per sapere i requisiti tecnici e le tecnologie implementate si faccia riferimento a 
+Le API dei servizi implementati sono state pensate per essere utilizzate dai nello stesso ambiente di sviluppo da noi utilizzato. Per sapere i requisiti tecnici e le tecnologie implementate si faccia riferimento a [Tecnologie Utilizzate](https://github.com/Testing-Game-SAD-2023/T23-G7/wiki/Tecnologie-utilizzate)
 
 I servizi implementati sono i seguenti:
 * Registrazione
