@@ -10,7 +10,6 @@ architetturale MVC separa in modo chiaro la logica di business dai dettagli dell
 manutenzione e riutilizzo del codice. Inoltre, permette lo sviluppo parallelo
 di diverse componenti, poiché ognuna ha una responsabilità specifica.
 
-![springMVC](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/c9edbba8-f715-4cec-9417-56a69a7fc44d)
 
 ### Spring MVC
 **Spring MVC** è un framework utilizzato per realizzare applicazioni web
@@ -30,15 +29,14 @@ gestione delle richieste e delle risposte che consente di mappare richieste
 HTTP a metodi specifici del controller utilizzando annotazioni come
 @RequestMapping.
 
+![springMVC](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/c9edbba8-f715-4cec-9417-56a69a7fc44d)
 
 ## Sequence Diagram: Progettazione
 Il team ha lavorato al raffinamento dei sequence diagram di analisi seguendo il pattern architetturale MVC ed introducendo vari scenari alternativi.
 
 ### Sequence Diagram: Registration
 
-![Sequence_Detail_Registration](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/5101f200-98cf-4db4-9dbe-3edc865905e2)
-![Sequence_Detail_Confirmation](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/7c1dc9f9-b7d0-45a4-bf20-de5450211e32)
-
+![Sequence_HighLevel_Registration](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/1b1cda84-f5d2-439c-8c16-d322c3ee3899)
 
 In figura , viene riportato il sequence diagram del caso d’uso "Registration". Lo studente inserisce le proprie informazioni e clicca il pulsante di
 registrazione sulla pagina di registrazione fornita da una View; viene inviata
@@ -56,8 +54,7 @@ registrazione completata, lo studente verrà indirizzato sulla pagina di login.
 
 ### Sequence Diagram: Login
 
-![Sequence_Detail_Login](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/ed49f3b3-8ef7-4c8a-9bb1-ac241433ae3c)
-
+![Sequence_HighLevel_Login](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/0266d984-63ee-4d5c-8cf5-1591dba355e9)
 
 In figura viene riportato il sequence diagram del caso d’uso "Login". Lo studente registrato, inserisce la propria email e la password e preme
 il bottone di login che è visibile sulla pagina Login fornita dalla View. Al
@@ -71,7 +68,7 @@ gioco e lo storico delle partite giocate.
 
 ### Sequence Diagram: Change Password
 
-![Sequence_Detail_ChangePassword](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/3f171d63-a0e0-4052-ae85-998f9c671879)
+![Sequence_HighLevel_ChangePassword](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/71832f69-f822-494b-9e57-fa6e2438ab61)
 
 
 In figura viene riportato il sequence diagram del caso d’uso "Change
@@ -91,7 +88,7 @@ login.
 
 ## Package Diagram
 
-![Package_diagram](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/f8b2d3e8-eb36-4ce5-8ae0-fa454a5f22e8)
+
 
 Il package diagram mostra l’organizzazione e le dipendenze tra i package
 in un sistema o un’applicazione software. Fornisce una panoramica su come
