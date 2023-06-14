@@ -12,5 +12,4 @@
 
 * $\textcolor[RGB]{90,0,0}{\src\main\java}$\src\main\resources : directory sorgente dove sono contenuti i package relativi ai template utilizzati. 
 
-![image](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/135827528/6a1db3a1-372a-4b21-8647-1912a4950deb)
 
