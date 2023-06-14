@@ -69,8 +69,9 @@ del sistema in caso di errori o interruzioni.
 codice, la documentazione e la facilità di individuazione e correzione
 degli errori.
 
-## Glossario
 ## Stima Dei Costi
+
+
 ## Visione ad alto livello del sistema
 In figura si presenta una vista semplice e chiara dall’esterno del
 sistema software, mostrando le User Interface con le quali le entità esterne
