@@ -225,7 +225,24 @@ Cerca nella base dati il token della password associato a un qualsiasi studente,
 
 **Return** : _true_, se il token esiste, _false_ altrimenti.
 
+## StudentDetailService
+Questi metodi servono per creare la sessione che dovrà poi essere gestita da Spring Security.
 
+    public UserDetails loadUserByUsername(String email)
+Metodo che carica lo StudentDetails a partire dalla sua email, che viene passata come parametro di ingresso.
 
+**Input**: _email_ ,parametro di tipo String che permette di cercare sulla base dati lo studente attraverso la sua email.
 
+**Return** : Ritorna l'oggetto StudentDetails, ereditata da UserDetails.
+
+**Exception**: UsernameNotFoundException, eccezione restituita quando l'email fornita in ingresso non corrisponde a nessuno studente nella base dati.
+
+## UtilityService
+Questo metodo serve per abilitare lo studente registrato dopo aver confermato l'email.
+
+    public void enableStudent(Student student)
+Metodo che permette di abilitare il nuovo studente registrato. L'abilitazione viene effettuata passando lo studente da abilitare come parametro {@code String}. Esso verrà abilitato settando a {code true} il campo enabled, e dopodiché salvato sulla base dati. Uso tipico: dal controller, per ottenere lo studente si può chiamare getStudentByConfirmationToken() e dopodiché passarlo come parametro.
+
+**Input**: _student_ parametro di tipo Student e rappresenta lo studente che deve essere abilitato.
+**Return**: Non ritorna valori.
 
