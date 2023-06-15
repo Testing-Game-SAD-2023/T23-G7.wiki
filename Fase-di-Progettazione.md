@@ -19,11 +19,14 @@ controller e offre alte funzionalità che facilitano lo sviluppo di applicazioni
 Web. In figura  viene mostrato il flusso di elaborazione delle richieste di
 Spring Web MVC **DispatcherServlet**.
 I vantaggi principali nell’utilizzo di Spring MVC sono stati:
+
 • Separazione dei compiti: adattamento al pattern architetturale MVC
 che consente di separare le diverse responsabilità dell’applicazione.
+
 • Ampia flessibilità: eterogeneità nella scelta degli strumenti e delle
 tecnologie da utilizzare nell’applicazione; facile integrazione con altri
 framework e librerie.
+
 • Gestione delle richieste e delle risposte: fornisce un sistema di
 gestione delle richieste e delle risposte che consente di mappare richieste
 HTTP a metodi specifici del controller utilizzando annotazioni come
