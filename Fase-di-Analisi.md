@@ -25,7 +25,7 @@ la propria email tramite URL inviato dal sistema;
 • Change Password: lo studente che ha già effettuato la registrazione potrà cambiare la propria password, utilizzando l’URL di verifica
 ricevuto tramite email.
 
-![Usecase](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/cf32e4df-94b7-4a63-bcca-2af4b412185e)
+![Usecase](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/1c1ed04d-92f7-41b0-8e60-d184b702250e)
 
 ## Sequence Diagram
 Si riportano i sequence diagram applicati in fase di analisi utilizzati per
@@ -36,7 +36,7 @@ nel tempo per ottenere un determinato risultato.
 
 ### Sequence Diagram: Registration
 
-![SequenceRegistrationAnalisi](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/a959552e-b94d-4d87-9f36-3abfdf59a184)
+![Sequence_Analysis_Registration_Success](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/6ee97314-5af1-47c8-ac44-53407e9cc213)
 
 In figura viene riportato il sequence diagram relativo al caso d’uso
 "Registration". L’attore è lo studente che intende registrarsi all’applicazione.
@@ -86,7 +86,7 @@ giocate dallo studente.
 
 ### Sequence Diagram: Change Password
 
-![SequenceChangePasswordAnalisi](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/25d52254-aa94-4c38-a1bd-eac2df41ad92)
+![Sequence_Analysis_ChangePassword_Success](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/7a34f0ba-898b-4486-a6aa-198d4f47c202)
 
 In figura viene riportato il sequence diagram relativo al caso d’uso
 "Change Password". L’attore è lo studente registrato che intende autenticarsi. L’interazione tra lo studente registrato e il sistema avviene tramite i
@@ -120,7 +120,7 @@ sincronizzazione tra attore-sistema, si riportano i seguenti activity diagram:
 
 ### Activity Diagram: Registration
 
-![ActivityRegistrationAnalisi](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/5deb4f43-d7a6-4431-bb22-9e01e58b217d)
+![Activity_Registration](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/f5181879-1b52-4dec-a12b-cabc1b38fac5)
 
 In figura viene riportato l’activity diagram relativo al caso d’uso
 "Registration". Sono state definite due partizioni: la prima rappresenta lo
@@ -135,7 +135,7 @@ e salvataggio dei dati dello studente all’interno della base dati; tale attivi
 ha come post-condizione che lo studente sarà registrato.
 ### Activity Diagram: Login
 
-![ActivityLoginAnalisi](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/206ecc92-38d5-427b-b05d-e5ed7c24c1c0)
+![Activity_Login](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/f52a1f6e-d157-48ed-be9d-05c2b3e66ce0)
 
 In figura  viene riportato l’activity diagram relativo al caso d’uso
 "Login". Sono state definite due partizioni: la prima rappresenta lo studente registrato che vuole effettuare l’autenticazione e la seconda rappresenta il sistema. Lo studente inserisce le proprie credenziali di accesso la cui
@@ -145,7 +145,7 @@ che lo studente risulti autenticato.
 
 ### Activity Diagram: Change Password
 
-![ActivityChangePasswordAnalisi](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/8147c34c-f7e7-4e7c-8f6b-f0488b840ad4)
+![Activity_ChangePassword](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/e06d7e69-3c84-4fb3-acd5-1b8deb0dafd6)
 
 In figura viene riportato l’activity diagram relativo al caso d’uso
 "Change Password". Sono state definite due partizioni: la prima rappresenta lo studente registrato che vuole effettuare il cambio della password e la
