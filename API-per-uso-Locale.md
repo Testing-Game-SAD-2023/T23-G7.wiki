@@ -56,7 +56,9 @@ Metodo che permette di salvare lo studente sulla base dati. Come parametro di in
 
 ### Autenticazione dello studente
 L'autenticazione dello studente viene gestita dal framework Spring Security, il quale fornisce un' _interface_ chiamata _UserDetailsService, che mette a disposizione tutte le funzioni per la gestione del login. In particolare, nel nostro caso, è stata utilizzata quest' interfaccia per la creazione di una classe ad hoc per l' autenticazione della Web App. 
+
     public class CustomUserDetailsService implements UserDetailsService{...}
+
 Questa classe utilizza il metodo _loadUserbyUsername(String email)_ la quale cerca per email lo studente nel database. In caso la ricerca abbia successo, carica le informazioni dello studente nella sessione della Web App, altrimenti lancia l'eccezione _UsernameNotFoundException_ .
 
 ***
