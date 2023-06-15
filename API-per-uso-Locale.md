@@ -108,9 +108,15 @@ che devono che devono essere opportunamente gestite con try-catch.
 **Exception type**: _PasswordTokenNotFoundException_ ,eccezione restituita quando il token della password fornito in input non viene trovato nella base dati.
 
 # Utils
+Di seguito vengono riportate le API dei servizi di Utilità.
+
 ## ConfirmationService
-    public void confirmStudentByToken(String confirmationToken);
+    
+public void confirmStudentByToken(String confirmationToken);
 Cerca nella base dati lo studente con il token fornito in input e in caso di studente lo abilita, altrimenti ritorna un'eccezione.
+
 	 * @param confirmationToken chiave di ricerca dello studente nella base dati.
+
 	 * @return Non restituisce valori.
+
 	 * @throws Eccezione restituita nel caso in cui non viene trovato lo studente nella base dati
