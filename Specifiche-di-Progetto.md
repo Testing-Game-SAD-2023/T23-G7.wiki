@@ -84,7 +84,8 @@ sistema software, mostrando le User Interface con le quali le entità esterne
 interagiscono e i servizi esterni che vengono utilizzati.
 
 ### Context Diagram
-![ContextDiagram](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/e8299f6e-4fbe-4be9-96dc-246321c4aa06)
+
+![Context](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/5649198e-3ea6-4b85-b379-3f351b5515bd)
 
 Nel sistema è previsto che tramite il browser si possa accedere alle seguenti
 interfacce utente:
