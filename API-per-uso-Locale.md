@@ -1,0 +1,102 @@
+#  Application Programming Interface
+Le seguenti API sono state pensate per essere utilizzate da altri moduli nello stesso ambiente utilizzato durante lo sviluppo. Per sapere i requisiti tecnici e le tecnologie implementate si faccia riferimento a [Tecnologie Utilizzate](https://github.com/Testing-Game-SAD-2023/T23-G7/wiki/Tecnologie-utilizzate)
+
+Le API offrono l'accesso ai seguenti servizi:
+* Registrazione
+* Login
+* Cambio Password
+
+## Strutture dati
+### Student
+La struttura dati utilizzata per memorizzare le informazioni personali e del profilo dello studente è la seguente:
+
+    //Informazioni personali
+    private String name;
+    private String surname;
+    private String gender;
+    private String nationality;
+    private String studyTitle;
+    private String dateOfBirth;
+
+    //Informazioni del profilo utente
+    private String email; //email fornita in fase di registrazione
+    private String password; //password per accedere al profilo
+    private String confirmToken; //token di conferma generato all'atto della registrazione per verificare il profilo. Usato con l'URL del sito. Cancellato una volta effettuato il processo. Invalidato dopo un certo tempo.
+    private String passwordToken; //token generato all'atto del cambio password per creare un URL unioco che permette di accedere alla pagina di cambio. Cancellato una volta effettuato il processo. Invalidato dopo un certo tempo.
+    private boolean enabled; //flag che indica se il profilo è stato abilitato (verificato).
+    private List<Role> roles = new ArrayList<>(); //lista di ruoli associati allo studente (in questo caso "STUDENT")
+
+### Role
+La struttura dati utilizzata per memorizzare le informazioni per la gestione del ruolo dello studente sull'applicazione è la seguente:
+
+    private long int id
+    private String name; //nome del ruolo
+
+I servizi espongono i seguenti metodi:
+
+## Registrazione
+
+### Salvataggio dello studente nella base dati 
+    void registerStudent(model.dto.Student studentForm, String URLweb, String URLpath)
+Metodo che permette di salvare lo studente sulla base dati. Come parametro di ingresso deve essere passato un oggetto di tipo _Student _con tutti i campi popolati escluso l'_id_, che verrà creato e associato allo studente automaticamente. Inoltre viene generato un token di conferma dell'identità, che viene inviato tramite email allo studente appena registrato al fine di verificare la sua identità. L'oggetto _studentForm _ può essere popolato da un apposito form.
+
+**Input**:
+* _studentForm_ oggetto di tipo {@code Student} che deve contenere i campi pieni, al fine di salvare lo studente sulla base dati.
+
+* _URLweb_ parametro che verrà inserito nel corpo dell'email, e funge da link di conferma per confermare l'identità dello studente.
+
+* _URLpath_ parametro che verrà inserito nel corpo dell'email, concatenato con URLweb, che indica un percorso del sito che effettuerà l'abilitazione dello studente.
+
+**Return type**: Non ritorna valori. Eventuali errori che possono presentarsi, sono eccezioni che devono che devono essere opportunamente gestite con try-catch.
+
+**Exception type**: _StudentAlreadyRegisteredException_ si sta tentato di salvare nella base dati uno studente con una email già registrata.
+
+## Login
+
+### Autenticazione dello studente
+L'autenticazione dello studente viene gestita dal framework Spring Security, il quale fornisce un' _interface_ chiamata _UserDetailsService, che mette a disposizione tutte le funzioni per la gestione del login. In particolare, nel nostro caso, è stata utilizzata quest' interfaccia per la creazione di una classe ad hoc per l' autenticazione della Web App. 
+    public class CustomUserDetailsService implements UserDetailsService{...}
+Questa classe utilizza il metodo _loadUserbyUsername(String email)_ la quale cerca per email lo studente nel database. In caso la ricerca abbia successo, carica le informazioni dello studente nella sessione della Web App, altrimenti lancia l'eccezione _UsernameNotFoundException_ .
+
+***
+	public String getStudentId()
+Metodo che permette di ricavare l'ID dello studente registrato dalla sessione.
+
+**Return type**: Ritorna un valore di tipo String che rappresetna l'ID univoco associato all'utente autenticato nella sessione corrente, null se non è autenticato.
+
+***
+    public boolean isStudentAuthenticated(org.springframework.security.core.Authentication authentication)
+Metodo che restituisce true se nella sessione corrente uno studente è autenticato. Se non è autenticato restituisce {@code false}.
+
+**Input**: _authentication_ istanza di tipo Authentication di Spring Security che permette di ricavare le informazioni della sessione corrente.
+
+**Return type**: Se nella sessione corrente, uno studente è loggato, allora ritorna true, altrimenti false.
+
+## Cambio Password
+### Richiesta del cambio password
+    public void beginChangePassword(String email, String URLweb, String URLpath)
+Metodo che permette di cominciare la procedura di cambio password. In particolare, controlla prima che lo studente sia registrato e che sia abilitato, e se vengono passati con successo genera un token di una pagina univoca, chiamato token password. Il token viene salvato sulla base dati e inviata tramite email allo studente. Se i controlli falliscono, restituisce le eccezioni descritte.
+**Input**:
+* _email_ parametro di tipo {@code String} che permette di cercare sulla base dati lo studente e inviare il token da cliccare.
+* _URLweb_ url del sito su cui utilizzare il servizio (es. http://www.miosito.it).
+* _URLpath_ url del percorso che verrà concatenato con URLsite per creare la pagina di procedura di cambio password. (es. /changePasswordProcess/").
+
+**Return type**: Non ritorna valori.
+
+**Exception type**: 
+* _StudentNotFoundException_ eccezione restituita quando l'email fornita in ingresso non corrisponde a nessuno studente nella base dati. 
+* _StudentNotEnabledException_ eccezione resistuita quando lo studente trovato con l'email fornita in ingresso non è abilitato.
+
+**Input**: _email_ parametro di tipo _String_ che permette di cercare sulla base dati lo studente a cui inviare il token da cliccare.
+
+**Return type**: Non ritorna valori. Le eccezioni che possono presentarsi devono essere opportunamente gestite con try-catch.
+
+**Exception type**: _StudentNotFoundException_ eccezione restituita quando l'email fornita in ingresso non corrisponde a nessuno studente nella base dati.
+***
+    public void changePassword(String passwordToken, String newPassword)
+
+**Input**:
+
+**Return type**:
+
+**Exception type**: 
