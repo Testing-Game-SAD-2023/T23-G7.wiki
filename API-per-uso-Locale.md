@@ -112,11 +112,120 @@ Di seguito vengono riportate le API dei servizi di Utilità.
 
 ## ConfirmationService
     
-public void confirmStudentByToken(String confirmationToken);
+    public void confirmStudentByToken(String confirmationToken);
 Cerca nella base dati lo studente con il token fornito in input e in caso di studente lo abilita, altrimenti ritorna un'eccezione.
 
-	 * @param confirmationToken chiave di ricerca dello studente nella base dati.
+**Input**: _confirmationToken_ chiave di ricerca dello studente nella base dati.
 
-	 * @return Non restituisce valori.
+**Return type**: Non restituisce valori.
 
-	 * @throws Eccezione restituita nel caso in cui non viene trovato lo studente nella base dati
+**Exception type**: _ConfirmationTokenNotFoundException_, Eccezione restituita nel caso in cui non viene trovato il token nella base dati
+
+## EmailService
+
+    public void sendEmailResetPassword(String email, String URLweb, String URLpath, String passwordToken)
+Metodo che sfrutta la SendMail per inviare una mail con uno specifico link atto al cambio della password.
+
+**Input**:
+* _email_ Parametro di tipo String che indica l'indirizzo email dell'utente a cui mandare la mail.
+
+* _URLweb_ Parametro di tipo String che indica l'URL del sito web sul quale collegarsi per ricevere il servizio.
+
+* _URLpath_ Parametro di tipo String che specifica il percorso "URLweb:8080/URLpath" al quale fare riferimento.
+
+* passwordToken Parametro di tipo String che indica il token randomico per poter verificare la email dello studente in maniera univoca.
+
+**Return type**: Il metodo non ritorna nessun parametro.
+
+    public void sendConfirmationEmail(String email, String URLweb, String URLpath, String confirmationToken)
+
+ Metodo che sfrutta la SendMail per inviare una mail all'indirizzo di posta elettronica inserito dall'utente per verificare la sua validità.
+
+**Input**:
+* _email_ Parametro di tipo String che indica l'indirizzo email dell'utente a cui mandare la mail.
+
+* _URLweb_ Parametro di tipo String che indica l'URL del sito web sul quale collegarsi per ricevere il servizio.
+
+* _URLpath_ Parametro di tipo String che specifica la pagina web dove avviare la conferma del servizio.
+
+* confirmationToken Parametro di tipo String che indica il token randomico per poter verificare la email dello studente in maniera univoca.
+
+**Return type**: Il metodo non ritorna nessun parametro.
+
+    private void sendEmail(String to, String subject, String body)
+Metodo che viene utilizzato per inviare effettivamente una mail all'indirizzo di posta elettronica passato in ingresso.
+
+**Input**:
+
+* _email_ Parametro di tipo String che indica l'indirizzo email dell'utente a cui mandare la mail.
+
+* _subject_ Parametro di String che indica il nome dell'oggetto della mail inviata dal servizio.
+
+* _body_ Parametro di tipo code String che rappresenta il body, ossia il corpo, del messaggio inviato tramite posta elettronica.
+
+**Return** : Il metodo non ritorna nessun parametro.
+
+## FindInfoService
+
+    deleteStudentByEmail(String email);
+Cerca nella base dati lo studente con l'email fornita in ingresso e lo cancella dalla base dati.
+
+**Input**: _email_, chiave di ricerca dello studente nella base dati.
+
+**Return**: Nessun valore.
+
+    public Student getStudentByEmail(String email)
+Cerca nella base dati lo studente con l'email fornita in ingresso e restituisce un oggetto Student popolato dalle informazioni trovate nella base dati. Restituisce null se l'email non corrisponde a nessuno studente.
+
+**Input**: _email_, chiave di ricerca dello studente nella base dati.
+
+**Return**: Restituisce un oggetto Student con i campi popolati se viene trovato oppure NULL se non viene trovato.
+
+    public Student getStudentByConfirmationToken(String confirmationToken)
+Cerca nella base dati lo studente con il token di conferma fornito in ingresso e restituisce un oggetto Student popolato dalle informazioni trovate nella base dati.
+
+**Input** : _confirmationToken_ ,che funge da chiave di ricerca dello studente nella base dati.
+
+**Return** : Restituisce un oggetto Student con i campi popolati se viene trovato oppure NULL se non viene trovato.
+
+**Exception type**: _ConfirmationTokenNotFoundException_, restituita quando nonn viene trovato lo studente sulla base dati cercandolo tramite il confirmationToken
+
+    public Student getStudentByPasswordToken(String passwordToken) 
+Cerca nella base dati lo studente con il token della password fornito in ingresso e restituisce un oggetto Student popolato dalle informazioni trovate nella base dati.
+
+**Input**: _passwordToken_ , che funge da chiave di ricerca dello studente nella base dati.
+
+**Return** : Restituisce un oggetto Student con i campi popolati se viene trovato oppure NULL se non viene trovato.
+
+    public Student getStudentById(String id) 
+Cerca nella base dati lo studente usando l'id fornito in ingresso e restituisce un oggetto Student popolato dalle informazioni trovate nella base dati.
+
+**Input**: _id_ che funge da chiave di ricerca dello studente nella base dati.
+
+**Return** : Restituisce un oggetto Student con i campi popolati se viene trovato oppure NULL se non viene trovato.
+
+    public boolean isStudentRegistered(String email)
+Cerca nella base dati lo studente con l'email fornita in ingresso e restituisce true se viene trovato, altrimenti false.
+
+**Input**: _email_ che funge da chiave di ricerca dello studente nella base dati.
+
+**Return** : _true_, se viene trovato uno studente con questa email, _false_ se non viene trovato.
+
+    public boolean doesConfirmationTokenExists(String confirmationToken) 
+Cerca nella base dati il token di conferma dell'identità associato a un qualsiasi studente, e se viene trovato restituisce true, altrimenti false.
+
+**Input**: _confirmationToken_ che funge da chiave di ricerca dello studente nella base dati.
+
+**Return** : _true_, se il token esiste, _false_ altrimenti.
+
+    public boolean doesPasswordTokenExists(String passwordToken) 
+Cerca nella base dati il token della password associato a un qualsiasi studente, e se viene trovato restituisce true, altrimenti false. Il token della password associato a uno studente registrato serve a generare una pagina web univoca per poter cambiare la password dello studente.
+
+**Input**: _PasswordToken_ che funge da chiave di ricerca dello studente nella base dati.
+
+**Return** : _true_, se il token esiste, _false_ altrimenti.
+
+
+
+
+
