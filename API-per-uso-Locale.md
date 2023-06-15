@@ -90,12 +90,7 @@ Metodo che permette di cominciare la procedura di cambio password. In particolar
 * _StudentNotFoundException_ eccezione restituita quando l'email fornita in ingresso non corrisponde a nessuno studente nella base dati. 
 * _StudentNotEnabledException_ eccezione resistuita quando lo studente trovato con l'email fornita in ingresso non è abilitato.
 
-**Input**: _email_ parametro di tipo _String_ che permette di cercare sulla base dati lo studente a cui inviare il token da cliccare.
 
-**Return type**: Non ritorna valori. Le eccezioni che possono presentarsi devono essere opportunamente gestite con try-catch.
-
-**Exception type**: _StudentNotFoundException_ eccezione restituita quando l'email fornita in ingresso non corrisponde a nessuno studente nella base dati.
-***
     public void changePassword(String passwordToken, String newPassword)
 Metodo che permette di effettuare il salvataggio della nuova password sulla base dati. In particolare, viene fornito il  token della password, preso dall'URL della pagina univoca e la nuova password in chiaro (NON cifrata). Alla fine del cambio, il token viene cancellato. Se il token della password non viene trovato, verrà restituita una eccezione.
 
