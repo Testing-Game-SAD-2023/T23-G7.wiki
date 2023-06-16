@@ -22,3 +22,5 @@ controllato la validità dei dati forniti, autenticherà il giocatore e gli forn
 ### [Fase di Progettazione](https://github.com/Testing-Game-SAD-2023/T23-G7/wiki/Fase-di-Progettazione)
 ### [Implementazione](https://github.com/Testing-Game-SAD-2023/T23-G7/wiki/Implementazione)
 ### [API](https://github.com/Testing-Game-SAD-2023/T23-G7/wiki/API)
+
+# Per la parte di Testing, si faccia riferimento alla Documentazione fornita
