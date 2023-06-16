@@ -36,7 +36,7 @@ nel tempo per ottenere un determinato risultato.
 
 ### Sequence Diagram: Registration
 
-![Sequence_Analysis_Registration_Success](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/6ee97314-5af1-47c8-ac44-53407e9cc213)
+![Sequence_Analysis_Registration_Success](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/157eaeb1-45ec-4495-ba7c-be0d2576eb34)
 
 In figura viene riportato il sequence diagram relativo al caso d’uso
 "Registration". L’attore è lo studente che intende registrarsi all’applicazione.
@@ -86,7 +86,7 @@ giocate dallo studente.
 
 ### Sequence Diagram: Change Password
 
-![Sequence_Analysis_ChangePassword_Success](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/7a34f0ba-898b-4486-a6aa-198d4f47c202)
+![Sequence_Analysis_ChangePassword_Success](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/573d6bde-bbdb-45fe-ae5d-fd7576980d06)
 
 In figura viene riportato il sequence diagram relativo al caso d’uso
 "Change Password". L’attore è lo studente registrato che intende autenticarsi. L’interazione tra lo studente registrato e il sistema avviene tramite i
