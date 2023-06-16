@@ -244,3 +244,6 @@ Metodo che permette di abilitare il nuovo studente registrato. L'abilitazione vi
 **Input**: _student_ parametro di tipo Student e rappresenta lo studente che deve essere abilitato.
 **Return**: Non ritorna valori.
 
+
+# PER LE REST API SI FACCIA RIFERIMENTO ALLA DOCUMENTAZIONE FORNITA
+
