@@ -97,7 +97,8 @@ panoramica sul raggruppamento dei diversi package nel sistema e sulle loro
 interazioni. Il package diagram in figura, mostra come i moduli sono
 stati ripartiti all’interno del progetto rispettando il pattern MVC.
 
-![Package_diagram (1)](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/cd333549-8f44-4264-967e-8599acc42629)
+
+![Package_Detail](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/8d1ae401-77a8-4501-af56-0475a0967dab)
 
 Nel caso specifico, le View sono contenute nel package "Resources", che
 contiene tutte le User Interfaces con le quali lo studente registrato/non regi-
@@ -315,26 +316,27 @@ verso ciascuna classe.
 
 ### RegistrationController
 
-![RegistrationController Class Diagram](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/0515c109-7866-4eaf-9757-6448b3cbf3ff)
+![RegistrationController Class Diagram](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/ad81e70a-0d37-4463-94ca-00c1b38c0637)
 
 ### ConfirmationController
 
-![ConfirmationController Class Diagram](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/d3038421-84bb-4b63-b2e8-e26b54e2ed92)
+![ConfirmationController Class Diagram](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/a7f7a9b5-a18d-4c88-9ea2-aadd91babf91)
 
 ### LoginController
 
-![LoginController Class Diagram](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/01742587-7647-4f58-be80-12f881e01b99)
+![LoginController Class Diagram](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/cfceb3fc-8200-4228-8202-75eae6d7abe9)
 
 ### ChangePasswordController
 
-![ChangePasswordController Class Diagram](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/d2f97e78-106d-4734-ae15-db4ddecb906f)
+![ChangePasswordController Class Diagram](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/dee6ee3a-8cab-4d74-af29-61a46097831d)
 
 ### ChangePasswordProcessController
 
-![ChangePasswordProcessController Class Diagram](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/8224694e-dc09-4b4a-8af5-834cfef75fc0)
+![ChangePasswordProcessController Class Diagram](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/e5aded0f-6425-40b7-a8d4-f82175432fcf)
 
 ### LogoutController
 
-![LogoutController Class Diagram](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/48b8351f-568d-4efd-9915-c2a4b5898de2)
+![LogoutController Class Diagram](https://github.com/Testing-Game-SAD-2023/T23-G7/assets/134618934/becdd1d6-02d1-4a55-b8d9-bc9c46010839)
+
 
 
