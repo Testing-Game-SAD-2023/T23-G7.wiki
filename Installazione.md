@@ -28,9 +28,11 @@ automation, per la generazione del file Jar bisogna seguire i seguenti passi:
 1. Importare il progetto all’interno dell’IDE. A tale scopo: File -> Import
 -> Maven -> Existing Maven Project e selezionare la cartella definita
 come Root.
+
 2. Una volta che il progetto viene caricato e le dipendenze risolte bisogna
 cliccare sulla root principale con il tasto destro. Sul menù a tendina
 che si apre: Run As -> Maven Clean;
+
 3. Infine, nuovamente: Tasto destro -> Run As -> Maven Install e attendere
 il messaggio Build Success in console.
 
@@ -50,6 +52,7 @@ due sezioni: la prima contiene la configurazione dell’applicazione principale,
 la seconda specifica la configurazione del Database.
 Per l’installazione nel Docker è necessario creare i file docker-compose.yml
 e Dockerfile.
+
 #### Esecuzione con parametri di Default 
 In questo caso l’applicazione è
 già fornita di file docker-compose.yml e Dockerfile pronti all’esecuzione. Per
@@ -57,15 +60,22 @@ poter generare il container e i suoi Docker bisogna eseguire nella cartella che
 contiene la directory chiamata target, che contiene l’eseguibile, il comando
 docker−compose up
 con privilegi di amministratore.
+
 ### Esecuzione con parametri personalizzati 
 Nel caso si volessero modificare
 i parametri di default bisogna modificare il dockerfile in questo modo:
+
 • FROM : impostare l’ambiente di esecuzione;
+
 • ARG JAR_FILE : specificare il percorso e il file eseguibile dell’applicazione;
+
 • COPY JAR_FILE: specificare il file eseguibile per il docker;
+
 • EXPOSE : porte esposte all’esterno dell’applicazione;
+
 • ENTRYPOINT : comando e parametri del comando per eseguire il
 programma specificato nel COPY .
+
 e poi specificare le porte esposte alla rete interna al container nel dockercompose.
 yml.
 Ricompilare il progetto ed esegure il comando docker-compose come specificato
@@ -73,11 +83,17 @@ in precedenza.
 ## Esecuzione tramite SpringToolSuite4
 Per esguire la web Application direttamente dall’IDE SpringToolSuite4
 si seguano i seguenti passi:
+
 1. File -> Import -> Maven -> Existing Maven Project
+
 2. Dal Project Explorer espandere il progetto e la cartella src/main/java
+
 3. Espandere il package com.testgame.gseven
+
 4. Tasto destro sul file GsevenApplication.java -> Run As -> Java Application
+
 5. Attendere che sulla console si visualizzi il seguente messaggio: Application
 availability
+
 6. Aprire il browser e lanciare "localhost:8080/login" per la schermata
 iniziale.
